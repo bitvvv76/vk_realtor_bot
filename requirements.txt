@@ -1,0 +1,5 @@
+vk_api
+python-dotenv
+gspread
+oauth2client
+openpyxl
